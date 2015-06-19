@@ -1,1 +1,1 @@
-([[/Images/spinware.png]])
+[[Images/spinware.png]]
