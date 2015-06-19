@@ -1,1 +1,1 @@
-[[Images/spinware.png]]
+![](https://github.com/textbrowser/spinware/blob/master/Images/spinware.png)
